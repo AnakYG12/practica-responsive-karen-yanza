@@ -1,0 +1,1 @@
+Las fotografías de la demostración se cargan desde Unsplash mediante enlaces en index.html y css/styles.css. Se requiere Internet.

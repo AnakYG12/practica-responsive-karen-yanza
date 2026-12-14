@@ -17,11 +17,16 @@ Sitio web de una pastelería artesanal con portada, descripción del establecimi
 - `index.html`: contenido del sitio.
 - `css/styles.css`: estilos y reglas responsive.
 - `imagenes/portada/`: imagen principal.
+<<<<<<< HEAD
 - `imagenes/productos/`: fotografías locales de productos (JPG).
 - `imagenes/iconos/`: iconos SVG de navegación y contacto.
 
 ## Imágenes
 Las fotografías están guardadas dentro de la carpeta `imagenes`; no dependen de enlaces externos.
+=======
+- `imagenes/productos/`: fotografías de productos.
+- `imagenes/iconos/`: iconos de navegación y contacto.
+>>>>>>> 6dc892539c3e8ca7cddb334810237d307b5530d6
 
 ## Ejecución
 Abrir `index.html` con Live Server desde Visual Studio Code.
